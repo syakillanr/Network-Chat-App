@@ -1,0 +1,10 @@
+# Ignore compiled binaries
+server
+client
+
+# Ignore object files
+*.o
+
+# Ignore temporary or backup files
+*~
+*.swp
